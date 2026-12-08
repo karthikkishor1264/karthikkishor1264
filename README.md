@@ -22,7 +22,11 @@ Kücher: business model for a swipe-based homemade food marketplace
 AquaNet/NetGuard: concept for biodegradable GPS tracking of fishing nets
 
 ## Skills
-Supply chain planning · RapidResponse · Process optimization · ArcGIS Online · Business modelling
+Supply Chain: Supply chain planning · Demand & supply planning · S&OP · RapidResponse · Process optimization
+Project Management: Project planning · Stakeholder management · Cross-functional collaboration · Risk management · Agile / Scrum
+Industry 4.0 & Digitalization: Digital transformation · Process digitalization · Process automation · ERP systems · IoT fundamentals · Smart supply chain concepts
+Data & Tools: Power BI · Excel · ArcGIS Online
+Business & Innovation: Business modelling · Innovation management   
 
 ## Certifications
 Kinaxis Certified Consultant · RapidResponse Author Level 2
